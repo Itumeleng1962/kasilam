@@ -11,13 +11,7 @@ export function Footer() {
           {/* Brand */}
           <div className="space-y-4">
             <div className="flex items-center space-x-3">
-              <div className="w-12 h-12 rounded-xl gradient-gold flex items-center justify-center">
-                <Building2 className="w-7 h-7 text-background" />
-              </div>
-              <div>
-                <div className="text-lg font-bold text-primary">KASILAM</div>
-                <div className="text-xs text-muted-foreground">Duma Business Network</div>
-              </div>
+              <img src="https://placehold.co/150x50/eeeeee/999999?text=Logo" alt="Logo Placeholder" className="rounded-md" />
             </div>
             <p className="text-sm text-muted-foreground">
               Empowering Kasi businesses through digital innovation and community-driven growth.

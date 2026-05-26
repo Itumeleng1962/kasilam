@@ -36,13 +36,7 @@ export function DashboardSidebar() {
       {/* Header */}
       <div className="p-6 border-b border-border">
         <Link to="/" className="flex items-center space-x-3 group">
-          <div className="w-10 h-10 rounded-lg gradient-gold flex items-center justify-center">
-            <Building2 className="w-6 h-6 text-background" />
-          </div>
-          <div>
-            <div className="font-bold text-primary">KASILAM</div>
-            <div className="text-xs text-muted-foreground">Business Hub</div>
-          </div>
+          <img src="https://placehold.co/150x50/eeeeee/999999?text=Logo" alt="Logo Placeholder" className="rounded-md" />
         </Link>
       </div>
 

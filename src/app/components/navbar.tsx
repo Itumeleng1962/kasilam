@@ -24,13 +24,7 @@ export function Navbar() {
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-3 group">
-            <div className="w-12 h-12 rounded-xl gradient-gold flex items-center justify-center glow-gold">
-              <Building2 className="w-7 h-7 text-background" />
-            </div>
-            <div className="hidden sm:block">
-              <div className="text-xl font-bold text-primary">KASILAM</div>
-              <div className="text-xs text-muted-foreground">Duma Business Network</div>
-            </div>
+            <img src="https://placehold.co/150x50/eeeeee/999999?text=Logo" alt="Logo Placeholder" className="rounded-md" />
           </Link>
 
           {/* Desktop Navigation */}
